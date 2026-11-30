@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="El Mundo de las Mascotas: información y consejos para cuidar a los animales.">
+<title>Inicio | El Mundo de las Mascotas</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+<header class="encabezado">
+  <a class="logo" href="index.html">🐾 El Mundo de las Mascotas</a>
+  <button class="menu-toggle" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false">☰ Menú</button>
+  <nav class="nav-lista">
+    <a href="index.html">Inicio</a>
+    <a href="informacion.html">Información</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contactenos.html">Contáctanos</a>
+  </nav>
+</header>
+<main>
+
+<section class="hero">
+<h1>¡Bienvenidos al mundo de las mascotas!</h1>
+<p>Las mascotas nos brindan compañía, cariño y alegría. Cuidarlas con responsabilidad es una forma de demostrarles amor.</p>
+<img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=80" alt="Perro disfrutando al aire libre">
+</section>
+<section>
+<h2>Consejo del día</h2>
+<p>Recuerda ofrecer agua limpia, alimento adecuado, actividad física y visitas al veterinario para mantener a tu mascota saludable.</p>
+</section>
+<section>
+<h2>🎵 Música de fondo</h2>
+<p>Puedes activar o pausar la música con el botón. La música no comienza sola.</p>
+<audio id="musica-fondo" src="audio/sonido-mascotas.wav" loop></audio>
+<button class="btn" id="boton-musica" type="button">Reproducir música</button>
+</section>
+<section>
+<h2>🐾 Nuestro sello</h2>
+<p>Un pequeño recordatorio de nuestra misión: cuidar con amor y responsabilidad.</p>
+<canvas id="sello-mascotas" width="320" height="180">Sello de cuidado responsable de mascotas</canvas>
+</section>
+
+
+<section id="seccion-productos">
+<h2>🐾 Productos para nuestras mascotas</h2>
+<p>Estos son algunos productos disponibles en nuestro catálogo.</p>
+<div id="lista-productos" class="row g-4" aria-live="polite"><p>Cargando productos...</p></div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center">Gráfico de precios de los productos</h2>
+  <p class="text-center">Comparación de los precios disponibles en nuestro catálogo.</p>
+  <div class="grafico-contenedor">
+    <canvas id="grafico-precios" height="140"></canvas>
+  </div>
+</section>
+
+<div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modal-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal-titulo">Producto</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body" id="modal-texto">Detalle del producto</div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer><p>© 2026 El Mundo de las Mascotas. Todos los derechos reservados.</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js"></script>
+<script src="app.js" defer></script>
+<script src="js/jquery.js" defer></script>
+</body>
+</html>
